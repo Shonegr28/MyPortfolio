@@ -1,9 +1,20 @@
 import React from 'react'
+import {BrowserRouter as Router,Routes,Route} from "react-router-dom";
+// import Navbar from './components/Navbar';
+import HomePage from './Pages/HomePage';
+
+
 
 const App = () => {
   return (
-    <div>App</div>
-  )
+    <Router>
+      
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        
+      </Routes>
+    </Router>
+    )
 }
 
 export default App

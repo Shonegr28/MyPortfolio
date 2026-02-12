@@ -1,1 +1,27 @@
 @import "tailwindcss";
+
+body {
+   background-color: black;
+}
+
+@layer components {
+  .uiverse-btn {
+    @apply relative m-0 h-auto cursor-pointer border-0 bg-transparent p-0
+           uppercase tracking-[1px] font-['Arial'] text-[50px];
+    color: transparent;
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.6);
+  }
+
+  .uiverse-btn .hover-text {
+    @apply absolute inset-0 box-border overflow-hidden transition-[width] duration-500;
+    width: 0%;
+    color: #37FF8B;
+    border-right: 6px solid #37FF8B;
+    -webkit-text-stroke: 1px #37FF8B;
+  }
+
+  .uiverse-btn:hover .hover-text {
+    width: 100%;
+    filter: drop-shadow(0 0 23px #37FF8B);
+  }
+}
